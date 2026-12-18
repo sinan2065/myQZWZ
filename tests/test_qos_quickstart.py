@@ -75,7 +75,7 @@ class QosAndQuickstartTests(unittest.TestCase):
         self.assertIn('net.ipv4.tcp_fin_timeout = 10', tcpfit_text)
         self.assertIn('net.ipv4.tcp_keepalive_time = 120', tcpfit_text)
         self.assertTrue(guard_cfg['conn_guard_enabled'])
-        self.assertEqual((guard_cfg['conn_soft_max'], guard_cfg['conn_target'], guard_cfg['conn_idle_sec']), (200, 199, 60))
+        self.assertEqual((guard_cfg['conn_soft_max'], guard_cfg['conn_target'], guard_cfg['conn_idle_sec']), (600, 500, 120))
         dropin = self.ctx.path('/etc/systemd/system/realm.service.d/10-tuning.conf').read_text(encoding='utf-8')
         self.assertIn('LimitNOFILE=1048576', dropin)
 

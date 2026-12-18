@@ -50,9 +50,9 @@ DEFAULT_QOS = {
     'syn_rate': 120,
     'syn_burst': 240,
     'conn_guard_enabled': True,
-    'conn_soft_max': 200,
-    'conn_target': 199,
-    'conn_idle_sec': 60,
+    'conn_soft_max': 600,
+    'conn_target': 500,
+    'conn_idle_sec': 120,
     'conn_check_interval_sec': 15,
     'ssh_ports': [22, 34202],
 }

@@ -44,8 +44,8 @@ DEFAULTS = {
     'retrans_min_tx_15s_mbps': 8.0, 'retrans_min_outsegs': 500,
     'retrans_trigger_pct': 8.0, 'retrans_trigger_hold_sec': 15,
     'retrans_clear_pct': 3.0,
-    'conn_guard_enabled': True, 'conn_soft_max': 200,
-    'conn_target': 199, 'conn_idle_sec': 60, 'conn_check_interval_sec': 15,
+    'conn_guard_enabled': True, 'conn_soft_max': 600,
+    'conn_target': 500, 'conn_idle_sec': 120, 'conn_check_interval_sec': 15,
     'ssh_ports': [22, 34202],
 }
 
