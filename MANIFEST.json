@@ -15,7 +15,7 @@
   "vps_toolkit/agent.py": "addb8861a336d9e5c3c097b3b062f58004255d7e0477192f65b1022703cffabc",
   "vps_toolkit/agent_batch.py": "6c501f8c2a3c220671d422640797899b7d8a765dd75b97abb9703e1da54b769c",
   "vps_toolkit/assets/TAT-LICENSE": "769423826f5532cfe3ee408b098f34765fa01013464c8b341807e04b7e2ebea6",
-  "vps_toolkit/assets/qos-guard.py": "c49e34b40c2d7d194bd47491aac38ae931578ddcb1eaef44a26fd28b88dc1db8",
+  "vps_toolkit/assets/qos-guard.py": "f2703e7ef1feec5536bc90fc3eea261bf70fee721e853e3f5a360ee7a865a8a3",
   "vps_toolkit/assets/tat-uninstall.sh": "f63d2b8fc0c79aa5c612c30bc03360c2c3a7b2f4d205eb7548acb3182a9bae58",
   "vps_toolkit/backup.py": "ce111d2d6e40c4d4d5e9aa35c752a517d9eef71283772c16c899d6a0ff8e904c",
   "vps_toolkit/cli.py": "31b2b89ccfd01de045c796bff0fcc1d8073be2d83b133f3d9d748bff517905f2",
@@ -31,7 +31,7 @@
   "vps_toolkit/presentation.py": "8f2c7e84c7c20c794c7b937f452c4cd78dd3b94e144d3a438391ae8e4afee9ba",
   "vps_toolkit/progress.py": "a7e70f05fa0c58c1add8fc1303af1807c89e8e6f912a3906e4548c447427d9cc",
   "vps_toolkit/qos.py": "a221836af22e37b2cfa5ae91dced91a2c64ea3c2621aa1885f0ea0e32636950b",
-  "vps_toolkit/qos_templates.py": "e8f9840a214b073efbb954411a12e119f84b491fa382cefe73794d46a4474db2",
+  "vps_toolkit/qos_templates.py": "d1b790cd8ebb54de777aa7c7d2fabff862e20eb59ccdfd7ecc9d49680028c38f",
   "vps_toolkit/quickstart.py": "844a34a6dcca7de32a3c967a755abea25b52e190596cfcab578ee7e1126f4786",
   "vps_toolkit/ratio.py": "2cbfac60c54c3e555fa7d2064d12b3cfa107f32dfcf113b4fc2f665f2e4ff1e3",
   "vps_toolkit/traffic.py": "097b78cdb2172d52785326938ffb2adecace2560edd3dfb611999ceed114f0be"
